@@ -1,0 +1,1 @@
+<center>© 2024 ezops LLC. All rights reserved.</center>
