@@ -1,3 +1,3 @@
 * Home
 * Umol Translator
-* * Installation
+ * Installation
