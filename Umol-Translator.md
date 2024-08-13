@@ -4,7 +4,7 @@
 
 ## Advanced Usage
 
-## Frequently Asked Questions (FAQ)
+## FAQ
 
 ## Troubleshooting
 
