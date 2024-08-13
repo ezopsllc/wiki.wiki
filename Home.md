@@ -1,3 +1,3 @@
 Welcome to the ezops wiki!
 
-* [Umol Translator](/ezopsllc/wiki/wiki/Umol-Meeting-Translator)
+* [Umol Meeting Translator](/ezopsllc/wiki/wiki/Umol-Meeting-Translator)
