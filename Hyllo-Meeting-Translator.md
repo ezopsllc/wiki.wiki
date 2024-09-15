@@ -18,8 +18,7 @@
 
 4. Check `BlackHole 2ch` and `Build-in Output`, and `Drift Correction`.
 
-![Aduio Devices](https://dist.hyllo.me/resources/BlackHole-setup-03.png)
-
+![Aduio Devices](https://dist.hyllo.me/resources/BlackHole-setup-04.png)
 
 
 Setup Complete
