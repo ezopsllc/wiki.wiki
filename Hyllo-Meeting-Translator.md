@@ -1,5 +1,7 @@
 ## Installation
 
+### Multi Output Device
+
 ## Basic Usage
 
 ## Advanced Usage
