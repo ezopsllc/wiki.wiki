@@ -35,9 +35,11 @@ Click the `play` button to start real-time translation.
 
 If you have already installed Blackhole, you need to:
 1. Set the system sound output to `Multi-Output Device`
+
 ![System Sound Output](https://dist.hyllo.me/resources/hyllo-meeting-translator-blackhole-01.png)
 
 2. Set the input device of Hyllo Meeting Translator to `BlackHole 2ch`
+
 ![Hyllo Meeting Translator Input](https://dist.hyllo.me/resources/hyllo-meeting-translator-blackhole-02.png)
 
 3. Click the `play` button to start real-time translation.
