@@ -25,6 +25,11 @@ Setup Complete
 
 ## Basic Usage
 
+![Aduio Devices](https://dist.hyllo.me/resources/hyllo-meeting-translator-mic.png)
+
+*If you don't install BlackHole, the software can only receive audio signals from the Mic. In this case, you need to use the speaker to play the audio content and the Mic will receive the audio signal.*
+
+
 ## Advanced Usage
 
 ## FAQ
