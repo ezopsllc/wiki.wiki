@@ -4,7 +4,7 @@
 
 #### Multi Output Device
 
-1. Open `Audio Midi Setup`. You can use `command+space` and type Audio Midi Setup to search.
+1. Open `Audio Midi Setup`. You can use `command+space` and type `Audio Midi Setup` to search.
 
 ![Search by Raycast](https://dist.hyllo.me/resources/BlackHole-setup-01.png)
 
