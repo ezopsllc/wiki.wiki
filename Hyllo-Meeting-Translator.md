@@ -42,6 +42,11 @@ If you have already installed Blackhole, you need to:
 
 3. Click the `play` button to start real-time translation.
 
+## Known Issues
+
+- Blackhole do not work with AirPods, reason [here](https://github.com/ExistentialAudio/BlackHole?tab=readme-ov-file#airpods-with-an-aggregatemulti-output-is-not-working)
+- You can not change the volume of a `Multi-Output device` due to system limitation, you can switch to `Build-in Output` and change volume, then change back to `Multi-Output device`
+
 ## FAQ
 
 ## Troubleshooting
@@ -49,3 +54,5 @@ If you have already installed Blackhole, you need to:
 ## Changelog
 
 ## Support Contact
+
+[Hyllo Support](mailto:support@hyllo.me)
