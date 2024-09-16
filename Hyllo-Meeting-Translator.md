@@ -57,6 +57,12 @@
 
 ![Setup Output for Multi-Output Device](https://dist.hyllo.me/resources/BlackHole-setup-04.png)
 
+5. Click `Open Anyway`
+
+![Click Open Anyway](https://dist.hyllo.me/resources/BlackHole-setup-07.png)
+
+
+
 
 Setup Complete
 
@@ -67,6 +73,30 @@ Setup Complete
 Click the `play` button to start real-time translation.
 
 *If you don't install BlackHole, the software can only receive audio signals from the Mic. In this case, you need to use the speaker to play the audio content and the Mic will receive the audio signal.*
+
+### Hyllo Meeting Translator Installation
+
+1. Show the packages you download from Hyllo website.
+
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/01.png)
+
+2. Drag Hyllo Meeting Translator into `Applications`
+
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/02.png)
+
+3. Click `Applications`, go into the folder and find `Hyllo Meeting Translator`
+
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/03.png)
+
+4. Double Click `Hyllo Meeting Translator`, you will see this warning, please click `Calcen`
+
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/04.png)
+
+5. Go to `System Preferences` -> `Security & Privacy` -> `General`
+
+
+
+
 
 ## Advanced Usage(With BlackHole)
 
