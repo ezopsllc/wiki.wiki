@@ -61,18 +61,7 @@
 
 ![Click Open Anyway](https://dist.hyllo.me/resources/BlackHole-setup-07.png)
 
-
-
-
-Setup Complete
-
-## Basic Usage(With Mic)
-
-![Hyllo Meeting Translator with Mic](https://dist.hyllo.me/resources/hyllo-meeting-translator-mic.png)
-
-Click the `play` button to start real-time translation.
-
-*If you don't install BlackHole, the software can only receive audio signals from the Mic. In this case, you need to use the speaker to play the audio content and the Mic will receive the audio signal.*
+5. Continue installing
 
 ### Hyllo Meeting Translator Installation
 
@@ -94,9 +83,26 @@ Click the `play` button to start real-time translation.
 
 5. Go to `System Preferences` -> `Security & Privacy` -> `General`
 
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/05.png)
+
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/06.png)
+
+6. Click `Open Anyway`
+
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/07.png)
 
 
 
+
+Setup Complete
+
+## Basic Usage(With Mic)
+
+![Hyllo Meeting Translator with Mic](https://dist.hyllo.me/resources/hyllo-meeting-translator-mic.png)
+
+Click the `play` button to start real-time translation.
+
+*If you don't install BlackHole, the software can only receive audio signals from the Mic. In this case, you need to use the speaker to play the audio content and the Mic will receive the audio signal.*
 
 ## Advanced Usage(With BlackHole)
 
