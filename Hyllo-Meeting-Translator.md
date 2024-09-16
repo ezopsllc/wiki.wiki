@@ -10,7 +10,34 @@
 
 ## Installation
 
-### BlackHole Setup
+### BlackHole for Hyllo Installation
+
+1. Show the packages you download from Hyllo website.
+
+![Show the installation packages](https://dist.hyllo.me/resources/blackhole-for-hyllo-installation/01.png)
+
+2. You may see this alert, because this software is not signed, I am trying to solve
+
+![Warning](https://dist.hyllo.me/resources/blackhole-for-hyllo-installation/02.png)
+
+3. Go to `System Preferences` -> `Security & Privacy` -> `General`
+
+![Go to System Preferences](https://dist.hyllo.me/resources/blackhole-for-hyllo-installation/03.png)
+
+4. Click `Open Anyway`
+
+![Click Open Anyway](https://dist.hyllo.me/resources/blackhole-for-hyllo-installation/04.png)
+
+5. Click `Open`
+
+![Click Open Anyway](https://dist.hyllo.me/resources/blackhole-for-hyllo-installation/05.png)
+
+6. Start installation
+
+![Click Open Anyway](https://dist.hyllo.me/resources/blackhole-for-hyllo-installation/06.png)
+
+
+### BlackHole for Hyllo Setup
 
 #### Multi Output Device
 
