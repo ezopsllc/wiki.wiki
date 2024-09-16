@@ -57,11 +57,8 @@
 
 ![Setup Output for Multi-Output Device](https://dist.hyllo.me/resources/BlackHole-setup-04.png)
 
-5. Click `Open Anyway`
+5. Setup Completed
 
-![Click Open Anyway](https://dist.hyllo.me/resources/BlackHole-setup-07.png)
-
-5. Continue installing
 
 ### Hyllo Meeting Translator Installation
 
@@ -77,7 +74,7 @@
 
 ![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/03.png)
 
-4. Double Click `Hyllo Meeting Translator`, you will see this warning, please click `Calcen`
+4. Double Click `Hyllo Meeting Translator`, you will see this warning, please click `Cancel`
 
 ![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/04.png)
 
@@ -91,10 +88,13 @@
 
 ![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/07.png)
 
+7. You may see this alert, because this software is not signed, I am trying to solve. Please click `Open`
 
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/08.png)
 
+8. You will see the interface of `Hyllo Meeting Translator`, Please click `OK` to grant the Mic permission.
 
-Setup Complete
+![Show the packages](https://dist.hyllo.me/resources/hyllo-meeting-translator-installation/09.png)
 
 ## Basic Usage(With Mic)
 
